@@ -1,0 +1,127 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* FRA Atlas Design System - Forest Rights Act WebGIS Platform */
+
+@layer base {
+  :root {
+    /* Core Brand Colors - Forest & Earth Inspired */
+    --background: 0 0% 100%;
+    --foreground: 30 25% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 25% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 25% 15%;
+
+    /* FRA Brand Colors */
+    --primary: 141 54% 33%;        /* Forest Green #2E7D32 */
+    --primary-foreground: 0 0% 98%;
+    --primary-light: 141 54% 45%;   /* Lighter forest green */
+    --primary-dark: 141 54% 25%;    /* Darker forest green */
+
+    --secondary: 16 35% 25%;        /* Earth Brown #5D4037 */
+    --secondary-foreground: 0 0% 98%;
+    --secondary-light: 16 35% 35%;  /* Lighter earth brown */
+
+    --accent: 201 91% 41%;          /* Sky Blue #0288D1 */
+    --accent-foreground: 0 0% 98%;
+    --accent-light: 201 91% 55%;    /* Lighter sky blue */
+
+    --highlight: 46 91% 55%;        /* Soil Yellow #FBC02D */
+    --highlight-foreground: 30 25% 15%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 141 54% 33%;
+
+    --radius: 0.5rem;
+
+    /* FRA Gradients & Special Effects */
+    --gradient-forest: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-earth: linear-gradient(135deg, hsl(var(--secondary)), hsl(var(--secondary-light)));
+    --gradient-sky: linear-gradient(135deg, hsl(var(--accent)), hsl(var(--accent-light)));
+    --gradient-hero: linear-gradient(135deg, hsl(var(--primary-dark)), hsl(var(--primary)), hsl(var(--accent)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--muted) / 0.5));
+
+    /* Map & Dashboard Specific */
+    --map-overlay: hsl(var(--primary) / 0.1);
+    --data-primary: hsl(var(--accent));
+    --data-secondary: hsl(var(--highlight));
+    --success: 141 76% 48%;          /* Forest success green */
+    --warning: 46 91% 55%;           /* Soil yellow */
+    --info: 201 91% 41%;             /* Sky blue */
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
